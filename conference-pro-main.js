@@ -62,8 +62,8 @@ $( ".news a" ).click(function() {
 
 //Count down script
 $( window ).on( "load", function(){
-	const startDate = new Date('Nov 12, 2026 09:00');
-	const endDate = new Date('Nov 25, 2026 14:00');
+	const startDate = new Date('Jan 25, 2027 09:00');
+	const endDate = new Date('Feb 05, 2027 14:00');
 	const currentDate = new Date();
 	
 	$('#timer-date').countdown(startDate, {elapse: true})

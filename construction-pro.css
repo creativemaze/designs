@@ -937,7 +937,7 @@ ul{
 
 /* --- 3.4. Construction Area Four --- */
 .construct_area_four{
-	max-width: 1400px;
+	max-width: 1200px;
 	margin: 0 auto;
 	padding: 0 25px;
 	margin-bottom: calc(9em - 15px);
@@ -1003,7 +1003,7 @@ ul{
 .portfolio_col{
 	flex: 33.33%;
 	width: 33.33%;
-	max-width: 500px;
+	max-width: 400px;
 	margin: 0 auto;
 	position: relative;
 }
