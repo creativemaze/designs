@@ -716,7 +716,7 @@ ul{
 }
 
 .tour_area{
-	min-height: 550px;
+	min-height: 650px;
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-position: center;
@@ -749,7 +749,7 @@ ul{
 	flex: 25%;
 	width: 25%;
 	padding: 0 25px;
-	min-height: 550px;
+	min-height: 650px;
 	border-right: solid 1px #6f6f6f;
 	transition: 0.5s;
 }

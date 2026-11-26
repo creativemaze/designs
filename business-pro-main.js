@@ -60,6 +60,10 @@ $( ".portfolio a" ).click(function() {
 	$('.business_area_five').animatescroll();
 });
 
+$( ".testimonials a" ).click(function() {
+	$('.business_area_seven').animatescroll();
+});
+
 $( ".news a" ).click(function() {
 	$('.business_area_eight').animatescroll();
 });
