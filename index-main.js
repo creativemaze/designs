@@ -17,7 +17,10 @@ function toggleAccordion() {
 
 items.forEach((item) => item.addEventListener('click', toggleAccordion));
 
-
+//Animate Scroll
+$( ".explore a" ).click(function() {
+	$('.home_group_two').animatescroll();
+});
 
 //Animate on Scroll default settings
 $(window).on('load', function () {
