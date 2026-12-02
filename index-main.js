@@ -39,4 +39,18 @@ $(function () {
 		anchorPlacement: 'top-bottom', // defines which position of the element regarding to window should trigger the animation
 
 	});
-});	
+});
+
+//Page Preloader
+document.onreadystatechange = function() {
+    if (document.readyState !== "complete") {
+        document.querySelector("body").style.visibility = "hidden";
+        document.querySelector("#loading").style.visibility = "visible";
+		document.querySelector(".slide_word").style.display = "none";
+		 
+    } else {
+        document.querySelector("#loading").style.display = "none";
+        document.querySelector("body").style.visibility = "visible";
+		document.querySelector(".slide_word").style.display = "block";
+    }
+};	
