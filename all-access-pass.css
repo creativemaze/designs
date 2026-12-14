@@ -331,7 +331,7 @@ ul{
 
 /* --- 3.1. Home Area One --- */
 .home_area_one{
-	max-width: 1125px;
+	max-width: 950px;
 	margin: 12em auto 9em;
 	padding: 0 25px;
 	position: relative;
@@ -340,6 +340,14 @@ ul{
 
 .home_group_one{
 	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.price_col{
+	flex: 50%;
+	width: 50%;
+	padding: 0 25px 25px;
 }
 
 .price_box{
@@ -352,6 +360,10 @@ ul{
 	background-color: #ffffff;
 	border: solid 2px #48bbd8;
 	border-radius: 15px;
+}
+
+.first_box{
+	border: solid 2px #e0e0e0;
 }
 
 .price_content{
@@ -379,7 +391,7 @@ ul{
 
 .price_value{
 	font-family: 'Montserrat' , Arial, sans-serif;
-	font-size: 40px;
+	font-size: 50px;
 	font-weight: 800;
 	display: block;
 	letter-spacing: 1px;
@@ -794,8 +806,6 @@ ul{
 		border-color: #111111;
 		color: #111111;
 	}
-	
-	
 }
 
 @media only screen and (max-width: 600px){
@@ -813,11 +823,17 @@ ul{
 		flex: 100%;
 		width: 100%;
 	}
+	
+	.price_col{
+		flex: 100%;
+		width: 100%;
+	}
 }
 
 @media only screen and (max-width: 420px){
 	.home_col,
-	.icon_col{
+	.icon_col,
+	.price_col{
 		padding-left: 0;
 		padding-right: 0;
 	}
